@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -34,11 +34,11 @@
 <main>
 
 <div class="callout">
-  <strong>Short version:</strong> TenantGo is an offlineâ€‘first propertyâ€‘management app.
+  <strong>Short version:</strong> TenantGo is an offline‑first property‑management app.
   All of your data (tenants, properties, payments, receipts, expenses, announcements) is
   stored <strong>only on your device</strong> in a local SQLite database. TenantGo does
   <strong>not</strong> operate a backend server, and does <strong>not</strong> ship any
-  analytics, advertising, or crashâ€‘reporting SDKs.
+  analytics, advertising, or crash‑reporting SDKs.
 </div>
 
 <h2>1. Who we are</h2>
@@ -55,9 +55,9 @@ private storage on your device.</p>
 There is no TenantGo backend. Uninstalling the app removes this data (unless you have
 previously exported a backup file to another location).</p>
 
-<h2>3. Thirdâ€‘party services you may choose to use</h2>
+<h2>3. Third‑party services you may choose to use</h2>
 
-<h3>Google Signâ€‘In (optional)</h3>
+<h3>Google Sign‑In (optional)</h3>
 <p>If you choose to sign in with Google, TenantGo uses the standard Google OAuth 2.0
 authorization flow with the scopes <code>openid</code>, <code>email</code>, and
 <code>profile</code>. Google returns your email address, name, and profile picture URL
@@ -67,35 +67,35 @@ TenantGo server.</p>
 
 <h3>Facebook Login (optional)</h3>
 <p>If you choose to sign in with Facebook, TenantGo requests the scopes
-<code>email</code> and <code>public_profile</code>. The same localâ€‘only storage rule
+<code>email</code> and <code>public_profile</code>. The same local‑only storage rule
 above applies.</p>
 
 <h3>WhatsApp (optional)</h3>
 <p>When you use the &ldquo;Broadcast via WhatsApp&rdquo; feature, TenantGo opens the
 installed WhatsApp application via a standard <code>whatsapp://</code> deep link and
-preâ€‘fills your chosen recipient and message. TenantGo does not send messages on your
+pre‑fills your chosen recipient and message. TenantGo does not send messages on your
 behalf. WhatsApp is a separate service governed by its own privacy policy.</p>
 
 <h2>4. Device permissions and why we use them</h2>
 <ul>
   <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code> on Android 13+, iOS
-  UNUserNotificationCenter authorization) &mdash; used to display local rentâ€‘due
+  UNUserNotificationCenter authorization) &mdash; used to display local rent‑due
   reminders you configure inside the app. If you deny this permission, the app still
-  works and falls back to showing due alerts inâ€‘app only.</li>
+  works and falls back to showing due alerts in‑app only.</li>
   <li><strong>Contacts</strong> (<code>READ_CONTACTS</code> / iOS
   <em>NSContactsUsageDescription</em>) &mdash; optional; only used when you explicitly
-  tap the contactâ€‘picker while entering a tenant&rsquo;s phone number, to import that
+  tap the contact‑picker while entering a tenant&rsquo;s phone number, to import that
   number into the tenant form. TenantGo does not read your address book in the
   background.</li>
   <li><strong>Internet</strong> (<code>INTERNET</code>,
   <code>ACCESS_NETWORK_STATE</code>) &mdash; used only for optional Google / Facebook
-  signâ€‘in flows described above.</li>
-  <li><strong>Biometric / fingerprint</strong> &mdash; optional; if you enable appâ€‘lock,
+  sign‑in flows described above.</li>
+  <li><strong>Biometric / fingerprint</strong> &mdash; optional; if you enable app‑lock,
   the OS handles the biometric check locally; biometric data never leaves the device
   and is never seen by the app.</li>
 </ul>
 
-<h2>5. Backup and export (userâ€‘initiated)</h2>
+<h2>5. Backup and export (user‑initiated)</h2>
 <p>The Settings screen lets you export an encrypted backup of your local database via
 the operating system&rsquo;s standard Share sheet. <strong>You</strong> choose the
 destination (email, Google Drive, local file, etc.). TenantGo does not upload your
@@ -104,7 +104,7 @@ backup anywhere by itself.</p>
 <h2>6. Analytics, crash reporting, and advertising</h2>
 <p><strong>None.</strong> TenantGo does not include Firebase Analytics, App Center
 Analytics, Google Analytics, Crashlytics, Sentry, AppsFlyer, AdMob, or any other
-thirdâ€‘party analytics, crashâ€‘reporting, or advertising SDK in Play Store release
+third‑party analytics, crash‑reporting, or advertising SDK in Play Store release
 builds.</p>
 
 <h2>7. Children</h2>
