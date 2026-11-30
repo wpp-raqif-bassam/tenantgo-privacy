@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TenantGo Privacy Policy</title>
+<style>
+  :root { --brand:#0D5F3B; --brand2:#43A874; --ink:#111; --muted:#555; --bg:#fafaf7; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  header { background:linear-gradient(120deg,var(--brand),var(--brand2)); color:#fff; padding:40px 24px; }
+  header .wrap { max-width:820px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:32px; }
+  header p { margin:0; opacity:.9; }
+  main { max-width:820px; margin:0 auto; padding:32px 24px 80px; }
+  h2 { color:var(--brand); margin-top:36px; border-bottom:2px solid rgba(13,95,59,.15); padding-bottom:6px; }
+  h3 { margin-top:24px; color:#222; }
+  ul { padding-left:22px; }
+  li { margin-bottom:6px; }
+  code { background:#eef; padding:1px 6px; border-radius:4px; font-size:.92em; }
+  .callout { background:#fff; border-left:4px solid var(--brand2); padding:14px 18px; margin:20px 0; border-radius:0 8px 8px 0; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .muted { color:var(--muted); font-size:.92em; }
+  footer { text-align:center; color:var(--muted); padding:24px; font-size:.9em; }
+  a { color:var(--brand); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>TenantGo Privacy Policy</h1>
+    <p>Effective date: <strong>1 September 2026</strong> &middot; Version 1.0</p>
+  </div>
+</header>
+<main>
+
+<div class="callout">
+  <strong>Short version:</strong> TenantGo is an offlineâ€‘first propertyâ€‘management app.
+  All of your data (tenants, properties, payments, receipts, expenses, announcements) is
+  stored <strong>only on your device</strong> in a local SQLite database. TenantGo does
+  <strong>not</strong> operate a backend server, and does <strong>not</strong> ship any
+  analytics, advertising, or crashâ€‘reporting SDKs.
+</div>
+
+<h2>1. Who we are</h2>
+<p>TenantGo (&ldquo;the app&rdquo;, &ldquo;we&rdquo;) is a mobile application published by
+<strong>Raqif Bassam</strong> (individual developer) for the Google Play Store. Contact:
+<a href="mailto:bassam146@gmail.com">bassam146@gmail.com</a>.</p>
+
+<h2>2. Data we collect and store</h2>
+<p>TenantGo stores the information you personally enter into the app (property details,
+tenant names and phone numbers, payment history, receipts, announcements, expenses,
+maintenance notes and photos) in a local SQLite database located inside the app&rsquo;s
+private storage on your device.</p>
+<p><strong>None of this data is transmitted to a server operated by TenantGo.</strong>
+There is no TenantGo backend. Uninstalling the app removes this data (unless you have
+previously exported a backup file to another location).</p>
+
+<h2>3. Thirdâ€‘party services you may choose to use</h2>
+
+<h3>Google Signâ€‘In (optional)</h3>
+<p>If you choose to sign in with Google, TenantGo uses the standard Google OAuth 2.0
+authorization flow with the scopes <code>openid</code>, <code>email</code>, and
+<code>profile</code>. Google returns your email address, name, and profile picture URL
+directly to the app; those values are stored <strong>only in the app&rsquo;s local
+database</strong> to identify your account on the device and are never sent to any
+TenantGo server.</p>
+
+<h3>Facebook Login (optional)</h3>
+<p>If you choose to sign in with Facebook, TenantGo requests the scopes
+<code>email</code> and <code>public_profile</code>. The same localâ€‘only storage rule
+above applies.</p>
+
+<h3>WhatsApp (optional)</h3>
+<p>When you use the &ldquo;Broadcast via WhatsApp&rdquo; feature, TenantGo opens the
+installed WhatsApp application via a standard <code>whatsapp://</code> deep link and
+preâ€‘fills your chosen recipient and message. TenantGo does not send messages on your
+behalf. WhatsApp is a separate service governed by its own privacy policy.</p>
+
+<h2>4. Device permissions and why we use them</h2>
+<ul>
+  <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code> on Android 13+, iOS
+  UNUserNotificationCenter authorization) &mdash; used to display local rentâ€‘due
+  reminders you configure inside the app. If you deny this permission, the app still
+  works and falls back to showing due alerts inâ€‘app only.</li>
+  <li><strong>Contacts</strong> (<code>READ_CONTACTS</code> / iOS
+  <em>NSContactsUsageDescription</em>) &mdash; optional; only used when you explicitly
+  tap the contactâ€‘picker while entering a tenant&rsquo;s phone number, to import that
+  number into the tenant form. TenantGo does not read your address book in the
+  background.</li>
+  <li><strong>Internet</strong> (<code>INTERNET</code>,
+  <code>ACCESS_NETWORK_STATE</code>) &mdash; used only for optional Google / Facebook
+  signâ€‘in flows described above.</li>
+  <li><strong>Biometric / fingerprint</strong> &mdash; optional; if you enable appâ€‘lock,
+  the OS handles the biometric check locally; biometric data never leaves the device
+  and is never seen by the app.</li>
+</ul>
+
+<h2>5. Backup and export (userâ€‘initiated)</h2>
+<p>The Settings screen lets you export an encrypted backup of your local database via
+the operating system&rsquo;s standard Share sheet. <strong>You</strong> choose the
+destination (email, Google Drive, local file, etc.). TenantGo does not upload your
+backup anywhere by itself.</p>
+
+<h2>6. Analytics, crash reporting, and advertising</h2>
+<p><strong>None.</strong> TenantGo does not include Firebase Analytics, App Center
+Analytics, Google Analytics, Crashlytics, Sentry, AppsFlyer, AdMob, or any other
+thirdâ€‘party analytics, crashâ€‘reporting, or advertising SDK in Play Store release
+builds.</p>
+
+<h2>7. Children</h2>
+<p>TenantGo is intended for property owners and landlords managing their own rental
+records. It is not directed to children under 13.</p>
+
+<h2>8. Your rights</h2>
+<p>Because your data lives only on your device, you have full and immediate control:
+you can delete individual records inside the app, clear all data from the Settings
+screen, or uninstall the app to remove everything.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If we update this policy we will change the effective date at the top of this page
+and, where practical, note the change in the app&rsquo;s release notes.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy? Email
+<a href="mailto:bassam146@gmail.com">bassam146@gmail.com</a>.</p>
+
+<p class="muted">This policy is provided in English only.</p>
+</main>
+<footer>&copy; 2026 Raqif Bassam &middot; TenantGo</footer>
+</body>
+</html>
